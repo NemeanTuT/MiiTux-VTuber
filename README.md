@@ -2,7 +2,9 @@
 
 MiiTux is a standalone Linux VTuber application for classic Mii avatars and rigged Tomodachi Life: Living the Dream avatars. It uses your webcam for face tracking, your microphone for lip-sync, and a local OBS Browser Source for streaming or recording.
 
-**Current build:** 2.2.0 public RC1, Linux x86-64. This clean public AppImage was tested on CachyOS with a fresh profile, local animation and optional legacy resource imports, and a rigged GLB with ten facial expressions. The previous local build was tested with camera, microphone and OBS. Other distributions and physical-device performance have not yet been verified with this exact public build.
+**Current build:** [1.0 Beta (1.0.0-beta.1)](https://github.com/bryanmendoza04192000-source/MiiTux-VTuber/releases/tag/v1.0.0-beta.1), Linux x86-64.
+
+**Beta notice:** This is the first public beta, not a stable release. Bugs and compatibility issues may occur. The rebuilt AppImage launched on CachyOS and all 156 frontend tests passed. The prior public candidate verified local resource imports and a ten-expression GLB; physical webcam, microphone, and OBS were tested on the earlier local build. Other distributions and physical-device performance have not yet been verified with this exact beta.
 
 ## 1. Download and launch
 
