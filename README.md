@@ -1,10 +1,16 @@
 # MiiTux VTuber
 
-MiiTux is a standalone Linux VTuber application for classic Mii avatars and rigged Tomodachi Life: Living the Dream avatars. It uses your webcam for face tracking, your microphone for lip-sync, and a local OBS Browser Source for streaming or recording.
+Hey! I wanted to use my own Tomodachi Mii on Linux, so I made MiiTux. It’s a free, open-source VTuber app for classic Mii avatars and compatible rigged Tomodachi Life: Living the Dream avatars. Just use your webcam, mic and OBS.
 
-**Current build:** 1.0.0-beta.2 Linux x86-64 (public beta). This public build passed 166 tests and launched on CachyOS. Camera, microphone and OBS were tested on the earlier local build. Performance on other devices and distributions is not yet verified with this exact public beta.
+[**Download MiiTux VTuber 1.0 Beta 3 for Linux**](https://github.com/bryanmendoza04192000-source/MiiTux-VTuber/releases/tag/v1.0.0-beta.3)
+
+**Current build:** 1.0.0-beta.3 Linux x86-64 (public beta). This public build passed 166 tests and launched on CachyOS. Camera, microphone and OBS were tested on the earlier local build. Performance on other devices and distributions is not yet verified with this exact public beta.
 
 ## Latest update (December 25, 2026)
+
+**Beta 3:** Updated the application icon to the black OBS-free design. No changes to the feature set or setup requirements.
+
+Earlier Beta 2 improvements:
 
 - The studio tutorial waits until the avatar and guide resources are ready. Nemean and Esmae introduce the Hide Preview performance tip in a two-character conversation, with slower text and longer natural pauses.
 - Both guides speak with original, soft retro 8-bit text sounds: lower pitch for Nemean and higher pitch for Esmae, synchronized with their dialogue.
@@ -17,7 +23,7 @@ MiiTux is in beta. Some avatars, advanced materials, tracking devices and graphi
 
 ## 1. Download and launch
 
-Download `MiiTux-VTuber.AppImage` from the Releases section. You do not need to install the original Windows MiiTuber app, Python, Node.js or Rust to run this AppImage.
+Grab `MiiTux-VTuber.AppImage` from the [current release page](https://github.com/bryanmendoza04192000-source/MiiTux-VTuber/releases/tag/v1.0.0-beta.3). You do not need to install the original Windows MiiTuber app, Python, Node.js or Rust to run this AppImage.
 
 - Right-click the AppImage, open **Properties → Permissions**, and enable **Is executable** (wording varies by desktop).
 - Double-click it to launch.
@@ -61,6 +67,8 @@ These original game resources are not bundled in the AppImage. Use your own lawf
 3. Open MiiTux VTuber, choose **Add Avatar**, and select the exported `.glb`.
 4. Save it, then open the avatar from your library.
 5. For original idle animations and emotes, open **Assets** and choose your decompressed `AnimationProduct.bfres` (not the `.zs` archive). Reopen the avatar after installing the resource.
+
+Want to add a custom prop? The Universal Converter includes **Model to GLB**. Import a supported 3D model or ZIP, preview it, export a GLB, then attach it to your Mii before exporting the avatar.
 
 A Tomodachi GLB does not require the Wii DAT file. A GLB exported with only one expression may support head tracking but not full facial expression switching. For face tracking and speech expressions, use the ten-variant export.
 
@@ -114,7 +122,7 @@ The Browser Source supplies the avatar image. Set up your microphone and gamepla
 
 ## Credits and distribution
 
-MiiTux is a Linux adaptation of [MiiTuber by Mohammed Njie](https://github.com/njiedev/miituber). Additional credits include [FFL.js by Arian Kordi](https://github.com/ariankordi/FFL.js), [MiiJS](https://github.com/Stewared/MiiJS), [FFL decompilation by AboodXD](https://github.com/aboood40091/ffl), [Mii Creator by kat21](https://mii.nxw.pw), and Google MediaPipe Face Landmarker. Keep the original project credits and AGPL-3.0-only license with the corresponding source when distributing the AppImage. Third-party notices must also be retained.
+Credit where it’s due: classic Wii Mii support is based on the original Windows version of [MiiTuber by 3weeksbuilding](https://github.com/njiedev/miituber). Tomodachi Life support and the separate [MiiTux Universal Converter](https://github.com/bryanmendoza04192000-source/MiiTux-Universal-Converter) were developed independently by Nemean. Additional credits include [FFL.js by Arian Kordi](https://github.com/ariankordi/FFL.js), [MiiJS](https://github.com/Stewared/MiiJS), [FFL decompilation by AboodXD](https://github.com/aboood40091/ffl), [Mii Creator by kat21](https://mii.nxw.pw), and Google MediaPipe Face Landmarker. Keep the original project credits and AGPL-3.0-only license with the corresponding source when distributing the AppImage. Third-party notices must also be retained.
 
 This is an independent fan project and is not affiliated with Nintendo. Mii, amiibo and Tomodachi Life are trademarks of their respective owners.
 
