@@ -2,9 +2,18 @@
 
 MiiTux is a standalone Linux VTuber application for classic Mii avatars and rigged Tomodachi Life: Living the Dream avatars. It uses your webcam for face tracking, your microphone for lip-sync, and a local OBS Browser Source for streaming or recording.
 
-**Current build:** [1.0 Beta (1.0.0-beta.1)](https://github.com/bryanmendoza04192000-source/MiiTux-VTuber/releases/tag/v1.0.0-beta.1), Linux x86-64.
+**Current build:** 1.0.0-beta.2 Linux x86-64 (public beta). This public build passed 166 tests and launched on CachyOS. Camera, microphone and OBS were tested on the earlier local build. Performance on other devices and distributions is not yet verified with this exact public beta.
 
-**Beta notice:** This is the first public beta, not a stable release. Bugs and compatibility issues may occur. The rebuilt AppImage launched on CachyOS and all 156 frontend tests passed. The prior public candidate verified local resource imports and a ten-expression GLB; physical webcam, microphone, and OBS were tested on the earlier local build. Other distributions and physical-device performance have not yet been verified with this exact beta.
+## Latest update (December 25, 2026)
+
+- The studio tutorial waits until the avatar and guide resources are ready. Nemean and Esmae introduce the Hide Preview performance tip in a two-character conversation, with slower text and longer natural pauses.
+- Both guides speak with original, soft retro 8-bit text sounds: lower pitch for Nemean and higher pitch for Esmae, synchronized with their dialogue.
+- Textured custom GLB props no longer wash out from the detected excessive neutral emission. This correction also applies to previously imported avatars and the direct OBS Browser Source renderer. Real mapped and colored emission remains supported.
+- For older exports with dark effects-layer patches, use the latest Model to GLB or Universal Converter to produce a new GLB and import it again.
+
+Original local game-derived guide portraits, captured facial overlays and animation data are not bundled. The public build uses illustrated tutorial fallbacks unless compatible local guide images are provided. For older avatars, optional legacy compatibility requires your own locally generated resources. Modern All 10 variants GLBs and the original user-supplied BFRES are recommended.
+
+MiiTux is in beta. Some avatars, advanced materials, tracking devices and graphics configurations may still have issues.
 
 ## 1. Download and launch
 
@@ -47,13 +56,27 @@ These original game resources are not bundled in the AppImage. Use your own lawf
 
 ### Tomodachi Life: Living the Dream
 
-1. Prepare your own compatible rigged Tomodachi GLB using a tool available to you. The converter is not distributed here.
-2. If using a compatible converter, export all ten facial expression variants.
+1. Open the [separate MiiTux Universal Converter](https://github.com/bryanmendoza04192000-source/MiiTux-Universal-Converter) with your own `Mii.sav`.
+2. Choose your resident, select **All 10 variants**, and click **Export GLB**.
 3. Open MiiTux VTuber, choose **Add Avatar**, and select the exported `.glb`.
 4. Save it, then open the avatar from your library.
 5. For original idle animations and emotes, open **Assets** and choose your decompressed `AnimationProduct.bfres` (not the `.zs` archive). Reopen the avatar after installing the resource.
 
 A Tomodachi GLB does not require the Wii DAT file. A GLB exported with only one expression may support head tracking but not full facial expression switching. For face tracking and speech expressions, use the ten-variant export.
+
+#### Obtain the optional animation file on CachyOS Linux
+
+From your own lawfully obtained, matching extracted RomFS, locate `Model/AnimationProduct.bfres.zs`. Open a terminal in the Model folder and run (requires the Zstandard package on CachyOS):
+
+```bash
+zstd -d AnimationProduct.bfres.zs
+```
+
+Choose the resulting `AnimationProduct.bfres` in **Assets** and reopen the avatar. This is optional for GLB import and required for original idle and emote animations. The game resource is not distributed with MiiTux.
+
+### Nemean’s guided tutorial
+
+Click **Tutorial** in the top bar. The tutorial waits until its local guide frames and initial resources are ready; the studio tutorial waits until the avatar model has loaded. Nemean and Esmae explain the performance tip together at the beginning of the studio tutorial. For better performance while streaming, click **Hide Preview**: tracking and OBS Browser Source continue running without rendering the local preview. The full-body guide highlights actual library and studio controls; use Prev, Replay, the chapter list, Next or Skip. The Add Avatar dialog is import-only: create/customize Tomodachi Miis in Universal Converter. The studio tutorial finishes with Nemean explaining that the app is in beta while both guides perform different dances when local guide renders are available. These original-game-derived local guide frames are not bundled in the AppImage; otherwise an original illustrated fallback is displayed.
 
 ## 3. Start face tracking and lip-sync
 
@@ -83,17 +106,19 @@ The Browser Source supplies the avatar image. Set up your microphone and gamepla
 
 - **No classic Mii:** check that the correct uncompressed `AFLResHigh_2_3.dat` was selected in Assets.
 - **Tomodachi avatar is in a T-pose:** install the matching `AnimationProduct.bfres` and reopen the avatar. The GLB alone contains a rig, but may not contain original idle animations.
+- **A prop has white textures or dark patches:** restart the updated app. White material washout is corrected on import; for a broken effects overlay, regenerate the GLB in the latest converter and reimport the avatar.
 - **The face does not move:** check the camera setting and make an **All 10 variants** export for Tomodachi avatars.
 - **The mouth is not moving:** select the right microphone, press Start, select a microphone-controlled Mouth source, and adjust gain/calibration.
 - **OBS shows a blank avatar:** restart using **Compatibility (image)**, copy the URL again, and check that MiiTux remains open with an avatar selected.
 - **An AppImage won't start:** verify that it is executable, that you are on x86-64 Linux, and try extract-and-run above.
-
-## Public build and source
-
-The GitHub release contains the application AppImage, the matching source archive, and SHA-256 checksums. Original game files, personal saves, extracted face textures, prepacked legacy animation tracks and timed expression data are not bundled. The optional legacy compatibility JSON can be imported under **Assets** if you generate it from your own local game resources; it is not needed for modern ten-variant GLBs. Tutorial audio is omitted from this public release.
 
 ## Credits and distribution
 
 MiiTux is a Linux adaptation of [MiiTuber by Mohammed Njie](https://github.com/njiedev/miituber). Additional credits include [FFL.js by Arian Kordi](https://github.com/ariankordi/FFL.js), [MiiJS](https://github.com/Stewared/MiiJS), [FFL decompilation by AboodXD](https://github.com/aboood40091/ffl), [Mii Creator by kat21](https://mii.nxw.pw), and Google MediaPipe Face Landmarker. Keep the original project credits and AGPL-3.0-only license with the corresponding source when distributing the AppImage. Third-party notices must also be retained.
 
 This is an independent fan project and is not affiliated with Nintendo. Mii, amiibo and Tomodachi Life are trademarks of their respective owners.
+
+### Fit View
+Use Fit View in the control deck or double-click the preview to bring the whole avatar back into frame. The preview fits its actual window shape; avatar tracking and native animations are unaffected.
+
+Older MiiTux converter GLBs are automatically checked for shallow rear scalp/hair intersections when opened. The correction is in memory and does not change original files. New corrected converter exports are not processed a second time.
