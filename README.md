@@ -2,7 +2,7 @@
 
 MiiTux is a standalone Linux VTuber application for classic Mii avatars and rigged Tomodachi Life: Living the Dream avatars. It uses your webcam for face tracking, your microphone for lip-sync, and a local OBS Browser Source for streaming or recording.
 
-**Current build:** 2.2.0 Linux x86-64 release candidate. Tested on CachyOS with a real camera, microphone and OBS. Other distributions have not yet been verified with this exact build.
+**Current build:** 2.2.0 public RC1, Linux x86-64. This clean public AppImage was tested on CachyOS with a fresh profile, local animation and optional legacy resource imports, and a rigged GLB with ten facial expressions. The previous local build was tested with camera, microphone and OBS. Other distributions and physical-device performance have not yet been verified with this exact public build.
 
 ## 1. Download and launch
 
@@ -45,8 +45,8 @@ These original game resources are not bundled in the AppImage. Use your own lawf
 
 ### Tomodachi Life: Living the Dream
 
-1. Open the separate **MiiTux Universal Converter** with your own `Mii.sav`.
-2. Choose your resident, select **All 10 variants**, and click **Export GLB**.
+1. Prepare your own compatible rigged Tomodachi GLB using a tool available to you. The converter is not distributed here.
+2. If using a compatible converter, export all ten facial expression variants.
 3. Open MiiTux VTuber, choose **Add Avatar**, and select the exported `.glb`.
 4. Save it, then open the avatar from your library.
 5. For original idle animations and emotes, open **Assets** and choose your decompressed `AnimationProduct.bfres` (not the `.zs` archive). Reopen the avatar after installing the resource.
@@ -85,6 +85,10 @@ The Browser Source supplies the avatar image. Set up your microphone and gamepla
 - **The mouth is not moving:** select the right microphone, press Start, select a microphone-controlled Mouth source, and adjust gain/calibration.
 - **OBS shows a blank avatar:** restart using **Compatibility (image)**, copy the URL again, and check that MiiTux remains open with an avatar selected.
 - **An AppImage won't start:** verify that it is executable, that you are on x86-64 Linux, and try extract-and-run above.
+
+## Public build and source
+
+The GitHub release contains the application AppImage, the matching source archive, and SHA-256 checksums. Original game files, personal saves, extracted face textures, prepacked legacy animation tracks and timed expression data are not bundled. The optional legacy compatibility JSON can be imported under **Assets** if you generate it from your own local game resources; it is not needed for modern ten-variant GLBs. Tutorial audio is omitted from this public release.
 
 ## Credits and distribution
 
