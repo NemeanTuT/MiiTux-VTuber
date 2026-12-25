@@ -1,0 +1,21 @@
+# Release binaries and user-supplied game resources are not repository content.
+*.AppImage
+*.sav
+*.bfres
+*.dat
+*.zs
+*.nsp
+*.xci
+*.zip
+*.tar.gz
+Heart files/
+romfs/
+exefs/
+resources-*/
+node_modules/
+target/
+dist/
+.env
+.env.*
+*.pem
+*.key
