@@ -2,11 +2,15 @@
 
 Hey! I wanted to use my own Tomodachi Mii on Linux, so I made MiiTux. It’s a free, open-source VTuber app for classic Mii avatars and compatible rigged Tomodachi Life: Living the Dream avatars. Just use your webcam, mic and OBS.
 
-[**Download MiiTux VTuber 1.0 Beta 3 for Linux**](https://github.com/bryanmendoza04192000-source/MiiTux-VTuber/releases/tag/v1.0.0-beta.3)
+[**Download MiiTux VTuber 1.0 Beta 3 for Linux**](https://github.com/NemeanTuT/MiiTux-VTuber/releases/tag/v1.0.0-beta.3-guides.1)
 
-**Current build:** 1.0.0-beta.3 Linux x86-64 (public beta). This public build passed 166 tests and launched on CachyOS. Camera, microphone and OBS were tested on the earlier local build. Performance on other devices and distributions is not yet verified with this exact public beta.
+**Current build:** 1.0.0-beta.3 Linux x86-64 (public beta). The guide hotfix (release revision guides.1) retains app version 1.0.0-beta.3, passed 167 tests and launched with a clean profile on CachyOS. Camera, microphone and OBS were tested on the earlier local build. Performance on other devices and distributions is not yet verified with this exact public beta.
 
-## Latest update (December 25, 2026)
+## Guide hotfix (December 26, 2026)
+
+- Nemean and Esmae now appear as fully animated, bundled guide characters on a clean Linux installation. No separate local guide cache is required. Illustrated fallback remains available if a bundled guide cannot load. Original Nintendo game source archives and personal saves are not included.
+
+## Previous update (December 25, 2026)
 
 **Beta 3:** Updated the application icon to the black OBS-free design. No changes to the feature set or setup requirements.
 
@@ -17,13 +21,13 @@ Earlier Beta 2 improvements:
 - Textured custom GLB props no longer wash out from the detected excessive neutral emission. This correction also applies to previously imported avatars and the direct OBS Browser Source renderer. Real mapped and colored emission remains supported.
 - For older exports with dark effects-layer patches, use the latest Model to GLB or Universal Converter to produce a new GLB and import it again.
 
-Original local game-derived guide portraits, captured facial overlays and animation data are not bundled. The public build uses illustrated tutorial fallbacks unless compatible local guide images are provided. For older avatars, optional legacy compatibility requires your own locally generated resources. Modern All 10 variants GLBs and the original user-supplied BFRES are recommended.
+The rendered Nemean and Esmae tutorial portraits and animation sheets are bundled; they are rendered images, not raw Nintendo source model or animation archives. Illustrated fallbacks are used only if a bundled image is missing or unreadable. For older avatars, optional legacy compatibility requires your own locally generated resources. Modern All 10 variants GLBs and the original user-supplied BFRES are recommended.
 
 MiiTux is in beta. Some avatars, advanced materials, tracking devices and graphics configurations may still have issues.
 
 ## 1. Download and launch
 
-Grab `MiiTux-VTuber.AppImage` from the [current release page](https://github.com/bryanmendoza04192000-source/MiiTux-VTuber/releases/tag/v1.0.0-beta.3). You do not need to install the original Windows MiiTuber app, Python, Node.js or Rust to run this AppImage.
+Grab `MiiTux-VTuber.AppImage` from the [current release page](https://github.com/NemeanTuT/MiiTux-VTuber/releases/tag/v1.0.0-beta.3-guides.1). You do not need to install the original Windows MiiTuber app, Python, Node.js or Rust to run this AppImage.
 
 - Right-click the AppImage, open **Properties → Permissions**, and enable **Is executable** (wording varies by desktop).
 - Double-click it to launch.
@@ -62,7 +66,7 @@ These original game resources are not bundled in the AppImage. Use your own lawf
 
 ### Tomodachi Life: Living the Dream
 
-1. Open the [separate MiiTux Universal Converter](https://github.com/bryanmendoza04192000-source/MiiTux-Universal-Converter) with your own `Mii.sav`.
+1. Open the [separate MiiTux Universal Converter](https://github.com/NemeanTuT/MiiTux-Universal-Converter) with your own `Mii.sav`.
 2. Choose your resident, select **All 10 variants**, and click **Export GLB**.
 3. Open MiiTux VTuber, choose **Add Avatar**, and select the exported `.glb`.
 4. Save it, then open the avatar from your library.
@@ -84,7 +88,7 @@ Choose the resulting `AnimationProduct.bfres` in **Assets** and reopen the avata
 
 ### Nemean’s guided tutorial
 
-Click **Tutorial** in the top bar. The tutorial waits until its local guide frames and initial resources are ready; the studio tutorial waits until the avatar model has loaded. Nemean and Esmae explain the performance tip together at the beginning of the studio tutorial. For better performance while streaming, click **Hide Preview**: tracking and OBS Browser Source continue running without rendering the local preview. The full-body guide highlights actual library and studio controls; use Prev, Replay, the chapter list, Next or Skip. The Add Avatar dialog is import-only: create/customize Tomodachi Miis in Universal Converter. The studio tutorial finishes with Nemean explaining that the app is in beta while both guides perform different dances when local guide renders are available. These original-game-derived local guide frames are not bundled in the AppImage; otherwise an original illustrated fallback is displayed.
+Click **Tutorial** in the top bar. The tutorial waits until its bundled guide frames and initial resources are ready; the studio tutorial waits until the avatar model has loaded. Nemean and Esmae explain the performance tip together at the beginning of the studio tutorial. For better performance while streaming, click **Hide Preview**: tracking and OBS Browser Source continue running without rendering the local preview. The full-body guide highlights actual library and studio controls; use Prev, Replay, the chapter list, Next or Skip. The Add Avatar dialog is import-only: create/customize Tomodachi Miis in Universal Converter. The studio tutorial finishes with Nemean explaining that the app is in beta while both guides perform different dances using the bundled guide renders. These rendered tutorial frames are bundled in the AppImage; an original illustrated fallback is displayed only if they cannot be loaded.
 
 ## 3. Start face tracking and lip-sync
 
@@ -122,7 +126,7 @@ The Browser Source supplies the avatar image. Set up your microphone and gamepla
 
 ## Credits and distribution
 
-Credit where it’s due: classic Wii Mii support is based on the original Windows version of [MiiTuber by 3weeksbuilding](https://github.com/njiedev/miituber). Tomodachi Life support and the separate [MiiTux Universal Converter](https://github.com/bryanmendoza04192000-source/MiiTux-Universal-Converter) were developed independently by Nemean. Additional credits include [FFL.js by Arian Kordi](https://github.com/ariankordi/FFL.js), [MiiJS](https://github.com/Stewared/MiiJS), [FFL decompilation by AboodXD](https://github.com/aboood40091/ffl), [Mii Creator by kat21](https://mii.nxw.pw), and Google MediaPipe Face Landmarker. Keep the original project credits and AGPL-3.0-only license with the corresponding source when distributing the AppImage. Third-party notices must also be retained.
+Credit where it’s due: classic Wii Mii support is based on the original Windows version of [MiiTuber by 3weeksbuilding](https://github.com/njiedev/miituber). Tomodachi Life support and the separate [MiiTux Universal Converter](https://github.com/NemeanTuT/MiiTux-Universal-Converter) were developed independently by Nemean. Additional credits include [FFL.js by Arian Kordi](https://github.com/ariankordi/FFL.js), [MiiJS](https://github.com/Stewared/MiiJS), [FFL decompilation by AboodXD](https://github.com/aboood40091/ffl), [Mii Creator by kat21](https://mii.nxw.pw), and Google MediaPipe Face Landmarker. Keep the original project credits and AGPL-3.0-only license with the corresponding source when distributing the AppImage. Third-party notices must also be retained.
 
 This is an independent fan project and is not affiliated with Nintendo. Mii, amiibo and Tomodachi Life are trademarks of their respective owners.
 
