@@ -2,13 +2,22 @@
 
 Hey! I wanted to use my own Tomodachi Mii on Linux, so I made MiiTux. It’s a free, open-source VTuber app for classic Mii avatars and compatible rigged Tomodachi Life: Living the Dream avatars. Just use your webcam, mic and OBS.
 
-[**Download MiiTux VTuber 1.0 Beta 3 for Linux**](https://github.com/NemeanTuT/MiiTux-VTuber/releases/tag/v1.0.0-beta.3-guides.1)
+## Choose your version
 
-**Current build:** 1.0.0-beta.3 Linux x86-64 (public beta). The guide hotfix (release revision guides.1) retains app version 1.0.0-beta.3, passed 167 tests and launched with a clean profile on CachyOS. Camera, microphone and OBS were tested on the earlier local build. Performance on other devices and distributions is not yet verified with this exact public beta.
+| Platform | Download app | Source |
+| --- | --- | --- |
+| **Linux x86-64** | [**Download for Linux (.AppImage)**](https://github.com/NemeanTuT/MiiTux-VTuber/releases/download/v1.0.0-beta.3-guides.1/MiiTux-VTuber.AppImage) | [Linux source ZIP](https://github.com/NemeanTuT/MiiTux-VTuber/releases/download/v1.0.0-beta.3-guides.1/MiiTux-VTuber-Source.zip) |
+| **Windows x64 (experimental)** | [**Download for Windows (.zip)**](https://github.com/NemeanTuT/MiiTux-VTuber/releases/download/v1.0.0-beta.3-guides.1/MiiTux-VTuber-Windows-x64-Bundled-Tutorial.zip) | [Windows source ZIP](https://github.com/NemeanTuT/MiiTux-VTuber/releases/download/v1.0.0-beta.3-guides.1/MiiTux-VTuber-Windows-Bundled-Tutorial-Source.zip) |
+
+[Release notes and all downloads](https://github.com/NemeanTuT/MiiTux-VTuber/releases/tag/v1.0.0-beta.3-guides.1) · Version `1.0.0-beta.3` (guide hotfix).
+
+Both versions have Nemean and Esmae built in. No original DAT, BFRES or personal saves are included.
+
+**Linux build:** 1.0.0-beta.3 Linux x86-64 (public beta). The guide hotfix (release revision guides.1) retains app version 1.0.0-beta.3, passed 167 tests and launched with a clean profile on CachyOS. Camera, microphone and OBS were tested on the earlier local build. Performance on other devices and distributions is not yet verified with this exact public beta.
 
 ## Guide hotfix (December 26, 2026)
 
-- Nemean and Esmae now appear as fully animated, bundled guide characters on a clean Linux installation. No separate local guide cache is required. Illustrated fallback remains available if a bundled guide cannot load. Original Nintendo game source archives and personal saves are not included.
+- Nemean and Esmae’s original animated guide assets are bundled in both Linux and Windows builds. No separate local guide cache is required. Illustrated fallback remains available if a bundled guide cannot load. Original Nintendo game source archives and personal saves are not included.
 
 ## Previous update (December 25, 2026)
 
@@ -29,7 +38,7 @@ MiiTux is in beta. Some avatars, advanced materials, tracking devices and graphi
 
 Open the current release page and download the Windows x64 ZIP. Extract the whole archive and launch `MiiTux-VTuber.exe`. Windows WebView2 and camera/microphone permissions are required. The native Windows build has the animated guides embedded; the frontend passed 167 tests. Native Windows hardware and GUI testing of this hotfix remain pending. The build is unsigned.
 
-## 1. Download and launch
+## 1. Download and launch on Linux
 
 Grab `MiiTux-VTuber.AppImage` from the [current release page](https://github.com/NemeanTuT/MiiTux-VTuber/releases/tag/v1.0.0-beta.3-guides.1). You do not need to install the original Windows MiiTuber app, Python, Node.js or Rust to run this AppImage.
 
