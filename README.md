@@ -8,13 +8,13 @@ Everything runs locally. No accounts, and no uploading your avatars anywhere.
 
 ## Download
 
-| Linux x86-64 | Windows x64 |
-| --- | --- |
-| [⬇ Download AppImage](https://github.com/NemeanTuT/MiiTux-VTuber/releases/download/v1.0.0-beta.3-guides.1/MiiTux-VTuber.AppImage) | [⬇ Download Windows ZIP](https://github.com/NemeanTuT/MiiTux-VTuber/releases/download/v1.0.0-beta.3-guides.1/MiiTux-VTuber-Windows-x64-Bundled-Tutorial.zip) |
+**Linux x86-64**
+
+[⬇ Download AppImage](https://github.com/NemeanTuT/MiiTux-VTuber/releases/download/v1.0.0-beta.3-guides.1/MiiTux-VTuber.AppImage)
 
 [All downloads and source code](https://github.com/NemeanTuT/MiiTux-VTuber/releases/tag/v1.0.0-beta.3-guides.1)
 
-On Linux, mark the AppImage executable and open it. If mounting fails, run it with `--appimage-extract-and-run`. On Windows, extract the ZIP before running the app.
+On Linux, mark the AppImage executable and open it. If mounting fails, run it with `--appimage-extract-and-run`.
 
 ## First-time setup
 
@@ -45,9 +45,9 @@ Open the avatar, set your camera and mic under Tracking and Microphone, then sta
 
 > Use **Hide Preview** for better performance while streaming. Tracking and OBS will keep running.
 
-## Windows and Linux
+## Linux compatibility
 
-Linux was tested on CachyOS. For Windows, run `MiiTux-VTuber.exe` from the extracted folder. You'll need WebView2 and permission to use your camera and microphone. Windows is an unsigned experimental beta; more hardware testing is still needed.
+Linux was tested on CachyOS.
 
 Will it work on every Linux distro? Sheesh, heck if I know. If something doesn't work, let me know so I can fix it.
 
@@ -57,7 +57,7 @@ Will it work on every Linux distro? Sheesh, heck if I know. If something doesn't
 
 ## Building from source
 
-If you're a developer, the corresponding Linux and Windows source ZIPs are available with the [release](https://github.com/NemeanTuT/MiiTux-VTuber/releases/tag/v1.0.0-beta.3-guides.1). The archives include build instructions and dependency requirements. Regular users only need the app download.
+If you're a developer, the corresponding Linux source ZIPs are available with the [release](https://github.com/NemeanTuT/MiiTux-VTuber/releases/tag/v1.0.0-beta.3-guides.1). The archives include build instructions and dependency requirements. Regular users only need the app download.
 
 ## License and credits
 

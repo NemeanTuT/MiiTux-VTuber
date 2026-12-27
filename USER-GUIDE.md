@@ -1,9 +1,5 @@
 # MiiTux VTuber — User Guide
 
-### Windows x64 (experimental)
-
-Open the current release page and download the Windows x64 ZIP. Extract the whole archive and launch `MiiTux-VTuber.exe`. Windows WebView2 and camera/microphone permissions are required. The native Windows build has the animated guides embedded; the frontend passed 167 tests. Native Windows hardware and GUI testing of this hotfix remain pending. The build is unsigned.
-
 ## 1. Download and launch on Linux
 
 Grab `MiiTux-VTuber.AppImage` from the [current release page](https://github.com/NemeanTuT/MiiTux-VTuber/releases/tag/v1.0.0-beta.3-guides.1). You do not need to install the original Windows MiiTuber app, Python, Node.js or Rust to run this AppImage.
